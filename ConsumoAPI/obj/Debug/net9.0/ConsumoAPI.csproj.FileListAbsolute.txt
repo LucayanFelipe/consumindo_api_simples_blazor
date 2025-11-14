@@ -1,0 +1,201 @@
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/appsettings.Development.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/appsettings.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/ConsumoAPI.staticwebassets.runtime.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/ConsumoAPI.staticwebassets.endpoints.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/ConsumoAPI
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/ConsumoAPI.deps.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/ConsumoAPI.runtimeconfig.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/ConsumoAPI.dll
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/ConsumoAPI.pdb
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/rpswa.dswa.cache.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.GeneratedMSBuildEditorConfig.editorconfig
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.AssemblyInfoInputs.cache
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.AssemblyInfo.cs
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.csproj.CoreCompileInputs.cache
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.MvcApplicationPartsAssemblyInfo.cache
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.RazorAssemblyInfo.cache
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.RazorAssemblyInfo.cs
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/rjimswa.dswa.cache.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/rjsmrazor.dswa.cache.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/rjsmcshtml.dswa.cache.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/scopedcss/bundle/ConsumoAPI.styles.css
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/scopedcss/projectbundle/ConsumoAPI.bundle.scp.css
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/e17ts1vyek-lugek5hnai.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/ywxgjl82oe-61n19gt1b8.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/li57yrp2hw-fr7q2aak1r.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/3mi2c7bsmj-bqjiyaj88i.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/f3peql47ip-c2jlpeoesf.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/pf3nfoiuqi-erw9l3u2r3.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/e8bfdk7zih-aexeepp0ev.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/n0zcrcdmnm-d7shbmvgxk.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/x42aiwsvoc-ausgxo2sd3.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/jgqy4llubh-k8d9w2qqmf.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/qydow5y7t9-cosvhxvwiu.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/7j2xiu7k8m-ub07r2b239.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/gvc9nv23k1-fvhpjtyr6v.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/5aq1n69cpm-b7pk76d08c.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/g68betd692-fsbi9cje9m.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/qdw86m948j-rzd6atqjts.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/oc199ncy7t-ee0r1s7dh0.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/4z1eiuehbf-dxx9fxp4il.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/jadtel8lqr-jd9uben2k1.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/wroyp451vv-khv3u5hwcm.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/ew2gxshuwt-r4e9w2rdcm.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/7862nc28xc-lcd1t2u6c8.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/kb7cnosq1u-c2oey78nd0.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/1fcpsmpcrt-tdbxkamptv.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/yz0hfsrp92-j5mq2jizvt.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/05n3q3squb-06098lyss8.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/bzw6z2ff7g-nvvlpmu67g.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/mnibaappyn-s35ty4nyc5.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/df5l3mafb3-pj5nd1wqec.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/h9i4bzyu27-46ein0sx1k.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/4u55hi6663-v0zj4ognzu.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/j3xwsl1k7c-37tfw0ft22.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/a19rcnjkid-hrwsygsryq.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/slxk5dh23r-pk9g2wxc8p.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/lw5bg0s28d-ft3s53vfgj.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/pica748yt7-6cfz1n2cew.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/2zinbnryfa-6pdc2jztkx.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/37uw9x7ukv-493y06b0oq.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/v3mobloqmg-iovd86k7lj.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/2d9mtuzstr-vr1egmr9el.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/e9xbtgherr-kbrnm935zg.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/sxbfomlaum-jj8uyg4cgr.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/gfvjgkghcl-y7v9cxd14o.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/tlcddu1e8j-notf2xhcfb.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/co2j0g9s09-h1s4sie4z3.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/d6g64qyq2w-63fj8s7r0e.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/c95hud473w-0j3bgjxly4.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/vjd3qu1cko-47otxtyo56.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/2ekhn350ck-4v8eqarkd7.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/6mvjaj0iju-l3n5xuwxn8.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/x7ofasir50-ilo7uva0vt.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/hh3jsss8fh-qlccset4i1.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/i3pvr2g8jl-lzl9nlhx6b.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/gdwhysgjlt-ag7o75518u.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/3il1x1zpgs-xzw0cte36n.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/riy4s3iyio-0i3buxo5is.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/fz2nx0tle1-o1o13a6vjx.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/g5bg3ly7tv-ttgo8qnofa.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/0hmrn63r40-2z0ns9nrw6.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/wlmnpg6nce-muycvpuwrr.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/g2qjbtnvgs-87fc7y1x7t.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/5zemrhqe6l-jfsiqqwiad.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/jh0cgd3r5n-p37y93t0z4.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/compressed/5rvmkcesw5-p37y93t0z4.gz
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/staticwebassets.build.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/staticwebassets.build.json.cache
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/staticwebassets.development.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.dll
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/refint/ConsumoAPI.dll
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.pdb
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.genruntimeconfig.cache
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ref/ConsumoAPI.dll
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/DotNetEnv.dll
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/bin/Debug/net9.0/Sprache.dll
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.csproj.AssemblyReference.cache
+/home/karan/RiderProjects/ConsumoAPI/ConsumoAPI/obj/Debug/net9.0/ConsumoAPI.csproj.Up2Date
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\appsettings.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\ConsumoAPI.staticwebassets.runtime.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\ConsumoAPI.staticwebassets.endpoints.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\ConsumoAPI.exe
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\ConsumoAPI.deps.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\ConsumoAPI.runtimeconfig.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\ConsumoAPI.dll
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\ConsumoAPI.pdb
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\DotNetEnv.dll
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\bin\Debug\net9.0\Sprache.dll
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.csproj.AssemblyReference.cache
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.AssemblyInfoInputs.cache
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.AssemblyInfo.cs
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.csproj.CoreCompileInputs.cache
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.RazorAssemblyInfo.cache
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.RazorAssemblyInfo.cs
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\scopedcss\bundle\ConsumoAPI.styles.css
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\scopedcss\projectbundle\ConsumoAPI.bundle.scp.css
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\e17ts1vyek-lugek5hnai.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\ywxgjl82oe-61n19gt1b8.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\li57yrp2hw-fr7q2aak1r.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\3mi2c7bsmj-bqjiyaj88i.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\f3peql47ip-c2jlpeoesf.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\pf3nfoiuqi-erw9l3u2r3.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\e8bfdk7zih-aexeepp0ev.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\n0zcrcdmnm-d7shbmvgxk.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\x42aiwsvoc-ausgxo2sd3.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\jgqy4llubh-k8d9w2qqmf.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\qydow5y7t9-cosvhxvwiu.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\7j2xiu7k8m-ub07r2b239.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\gvc9nv23k1-fvhpjtyr6v.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\5aq1n69cpm-b7pk76d08c.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\g68betd692-fsbi9cje9m.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\qdw86m948j-rzd6atqjts.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\oc199ncy7t-ee0r1s7dh0.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\4z1eiuehbf-dxx9fxp4il.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\jadtel8lqr-jd9uben2k1.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\wroyp451vv-khv3u5hwcm.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\ew2gxshuwt-r4e9w2rdcm.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\7862nc28xc-lcd1t2u6c8.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\kb7cnosq1u-c2oey78nd0.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\1fcpsmpcrt-tdbxkamptv.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\yz0hfsrp92-j5mq2jizvt.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\05n3q3squb-06098lyss8.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\bzw6z2ff7g-nvvlpmu67g.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\mnibaappyn-s35ty4nyc5.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\df5l3mafb3-pj5nd1wqec.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\h9i4bzyu27-46ein0sx1k.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\4u55hi6663-v0zj4ognzu.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\j3xwsl1k7c-37tfw0ft22.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\a19rcnjkid-hrwsygsryq.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\slxk5dh23r-pk9g2wxc8p.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\lw5bg0s28d-ft3s53vfgj.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\pica748yt7-6cfz1n2cew.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\2zinbnryfa-6pdc2jztkx.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\37uw9x7ukv-493y06b0oq.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\v3mobloqmg-iovd86k7lj.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\2d9mtuzstr-vr1egmr9el.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\e9xbtgherr-kbrnm935zg.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\sxbfomlaum-jj8uyg4cgr.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\gfvjgkghcl-y7v9cxd14o.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\tlcddu1e8j-notf2xhcfb.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\co2j0g9s09-h1s4sie4z3.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\d6g64qyq2w-63fj8s7r0e.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\c95hud473w-0j3bgjxly4.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\vjd3qu1cko-47otxtyo56.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\2ekhn350ck-4v8eqarkd7.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\6mvjaj0iju-l3n5xuwxn8.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\x7ofasir50-ilo7uva0vt.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\hh3jsss8fh-qlccset4i1.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\i3pvr2g8jl-lzl9nlhx6b.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\gdwhysgjlt-ag7o75518u.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\3il1x1zpgs-xzw0cte36n.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\riy4s3iyio-0i3buxo5is.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\fz2nx0tle1-o1o13a6vjx.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\g5bg3ly7tv-ttgo8qnofa.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\0hmrn63r40-2z0ns9nrw6.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\wlmnpg6nce-muycvpuwrr.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\g2qjbtnvgs-87fc7y1x7t.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\5zemrhqe6l-jfsiqqwiad.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\jh0cgd3r5n-5e37rq6xbi.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\compressed\5rvmkcesw5-5e37rq6xbi.gz
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets\msbuild.ConsumoAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets\msbuild.ConsumoAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets\msbuild.build.ConsumoAPI.props
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.ConsumoAPI.props
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.ConsumoAPI.props
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.csproj.Up2Date
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.dll
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\refint\ConsumoAPI.dll
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.pdb
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ConsumoAPI.genruntimeconfig.cache
+C:\Users\lucay\Desktop\IFRO\Linguagem visual II\ConsumoAPI\ConsumoAPI\ConsumoAPI\obj\Debug\net9.0\ref\ConsumoAPI.dll
